@@ -1,5 +1,7 @@
 ### EX9 Preprocessing on Twitter Data using Rapidminer
-### DATE: 
+### DATE: 21-11-2026
+### Name: THARUN SRIDHAR
+### RegNo: 212223230230
 ### AIM: To implement preprocessing technique on Twitter Data using Rapidminer
 ### Description: 
 <div align = "justify">
@@ -26,5 +28,11 @@ for this purpose.
 
 
 ### Output:
+<img width="1916" height="338" alt="image" src="https://github.com/user-attachments/assets/c9736f9a-0fe8-4f0d-a126-78271a8eeb48" />
+
+<img width="1373" height="840" alt="image" src="https://github.com/user-attachments/assets/45f42573-0c57-4e88-8523-c9d6ce0e376b" />
+
+<img width="1917" height="1013" alt="image" src="https://github.com/user-attachments/assets/c5ae23e2-42b7-4cfd-aa20-8e069854e070" />
 
 ### Result:
+Thus preprocessing technique on Twitter Data using Rapidminer is implemented.
